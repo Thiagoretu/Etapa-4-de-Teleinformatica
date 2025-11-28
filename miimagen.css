@@ -1,0 +1,11 @@
+div {
+    background-color: rgb(102, 165, 89);
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    margin: 300px;
+    border-radius: 100px;
+    /* este es el numero de sombra: #1*/
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrarse</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>Registrarse</h1>
+    <p>Creá tu cuenta del portafolio</p>
+</header>
+
+<section class="proyectos">
+    <h2>Completá tus datos</h2>
+
+    <div class="cards">
+        <div class="card-proyecto" style="width: 400px;">
+
+            <form action="register.php" method="POST">
+
+                <label>Nombre completo</label>
+                <input type="text" name="nombre" placeholder="Tu nombre" required
+                       style="width: 95%; padding: 12px; margin-bottom: 15px;">
+
+                <label>Email</label>
+                <input type="email" name="email" placeholder="Tu email" required
+                       style="width: 95%; padding: 12px; margin-bottom: 15px;">
+
+                <label>Contraseña</label>
+                <input type="password" name="password" placeholder="Elegí una contraseña" required
+                       style="width: 95%; padding: 12px; margin-bottom: 15px;">
+
+                <button type="submit" class="btn">Crear Cuenta</button>
+
+                <p style="margin-top: 12px;">
+                    ¿Ya tenés cuenta? <a href="login.html">Iniciá sesión</a>
+                </p>
+
+            </form>
+
+        </div>
+    </div>
+</section>
+
+</body>
+</html>

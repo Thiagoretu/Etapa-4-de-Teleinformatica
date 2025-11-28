@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>Iniciar Sesión</h1>
+    <p>Entrá a tu portafolio</p>
+</header>
+
+<section class="proyectos">
+    <h2>Ingresá tus datos</h2>
+
+    <div class="cards">
+        <div class="card-proyecto" style="width: 400px;">
+
+            <form action="login.php" method="POST">
+
+                <label>Email</label>
+                <input type="email" name="email" placeholder="Tu email" required
+                       style="width: 95%; padding: 12px; margin-bottom: 15px;">
+
+                <label>Contraseña</label>
+                <input type="password" name="password" placeholder="Tu contraseña" required
+                       style="width: 95%; padding: 12px; margin-bottom: 15px;">
+
+                <button type="submit" class="btn">Ingresar</button>
+
+                <p style="margin-top: 12px;">
+                    ¿No tenés cuenta? <a href="register.html">Registrate acá</a>
+                </p>
+            </form>
+
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
